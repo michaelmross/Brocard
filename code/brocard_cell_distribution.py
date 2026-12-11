@@ -110,6 +110,10 @@ def report(d):
     print(f"  n {n}, mean z {d.z.mean():+.4f}, sd z {d.z.std():.4f}, |z|>3 {int((d.z.abs() > 3).sum())}"
           f" ({2 * n * norm.sf(3):.1f}), |z|>4 {int((d.z.abs() > 4).sum())} ({2 * n * norm.sf(4):.1f})")
     print(f"  smallest expected count {d.E.min():.1f} (p1={int(d.loc[d.E.idxmin(), 'p1'])})")
+    gp = d.Gap / d.p1
+    i = gp.idxmax()
+    print(f"  largest gap ratio g/p1 {gp.max():.5f} (p1={int(d.p1[i])}, g={int(d.Gap[i])}), so every gap is at most"
+          f" p1/{math.floor(1 / gp.max())}; smallest kappa {d.kappa.min():.4f}")
     for lab, g in (("all", d), ("A", d[d.sweep == "A"]), ("B", d[d.sweep == "B"])):
         m = g.z.abs().max()
         pct = (1 - 2 * norm.sf(m)) ** len(g)

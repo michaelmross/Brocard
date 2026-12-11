@@ -2,14 +2,12 @@
 
 Michael M. Ross, Independent Researcher (michaelmross@cantab.net), December 2026
 
-Supporting files for the note of the same title. For consecutive primes p_k < p_{k+1}, the note compares the number of primes between p_k^2 and p_{k+1}^2 with Cramér's model and with the Hardy–Littlewood (Montgomery–Soundararajan) variance, for every cell with p_k ≥ 1000 and p_{k+1} ≤ 4,000,037.
+Data, code and analysis record for the note of the same title, which is published separately on Zenodo. For consecutive primes p_k < p_{k+1}, the note compares the number of primes between p_k^2 and p_{k+1}^2 with Cramér's model and with the Hardy–Littlewood (Montgomery–Soundararajan) variance, for every cell with p_k ≥ 1000 and p_{k+1} ≤ 4,000,037.
 
 ## Contents
 
 | Path | What it is |
 |---|---|
-| `note/prime_counts_brocard_cells.tex` | LaTeX source of the note |
-| `note/prime_counts_brocard_cells.pdf` | The compiled note |
 | `code/brocard_cell_distribution.py` | Regenerates the note's tables, figures and statistics from the two sweep files |
 | `data/4x10e12_sweep_ratio.csv` | Sweep A: 148,934 cells, p_{k+1} ≤ 2,000,029 (squares up to 4×10^12) |
 | `data/1.6x10e13_sweep_ratio.csv` | Sweep B: 134,213 rows. The first repeats the last row of sweep A, and the other 134,212 continue to p_{k+1} = 4,000,037 (squares up to 1.6×10^13) |
@@ -54,11 +52,11 @@ The script reads the two files in `data/`, checks the row identities (consecutiv
 
 Standard errors printed for correlations (1/√n) and standard deviations (1/√(2n)) are nominal: they treat the observations as independent.
 
-To rebuild the PDF, run `pdflatex prime_counts_brocard_cells.tex` twice in `note/`. The figures are taken from `../output/`.
-
 ## The analysis record
 
-`record/prime_counts_analysis_record.ipynb` holds every run made from the first look at sweep A to the final run of the script, in the order run, each with its code and recorded output. Each code cell's metadata (`metadata.run.times`) gives the run's start and end times in UTC. The notebook was assembled from the compute log, not re-executed. It documents what was run and is not meant to be run again: its paths are those of the analysis machine, and some figure and reference cells load helpers that exist only there. Use the script to reproduce the results.
+`record/prime_counts_analysis_record.ipynb` holds, in the order run, every run that computed from the sweep data, drew a figure of it or ran the script, from the first look at sweep A to the final run of the script. Each cell has the run's code and recorded output, and its metadata (`metadata.run.times`) gives the start and end times in UTC. Runs that only looked up references, worked on the text of the note or inspected the record are left out, as is one run that redrew the figures only to check their layout. None of the omitted runs computed a new result from the sweep data, and no earlier run read either sweep file.
+
+The notebook was assembled from the compute log, not re-executed. It documents what was run and is not meant to be run again: its paths are those of the analysis machine, and some cells load helpers that exist only there. Use the script to reproduce the results.
 
 The predictions tested in the note were recorded before the statistics they predict were computed:
 

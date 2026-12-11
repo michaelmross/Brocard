@@ -16,6 +16,7 @@ Held-out test on sweep B (predictions fixed before sweep B was analyzed)
 All cells with p1 >= 1000
   n 282978, mean z -0.0006, sd z 1.0016, |z|>3 770 (764.0), |z|>4 16 (17.9)
   smallest expected count 294.5 (p1=1019)
+  largest gap ratio g/p1 0.02562 (p1=1327, g=34), so every gap is at most p1/39; smallest kappa 0.1073
   all: max|z| 4.359 at the 2.5th percentile of the null maximum; skewness +0.0013, excess kurtosis -0.0001
   A: max|z| 4.359 at the 14.3th percentile of the null maximum; skewness +0.0006, excess kurtosis -0.0065
   B: max|z| 4.271 at the 7.4th percentile of the null maximum; skewness +0.0022, excess kurtosis +0.0070
