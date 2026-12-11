@@ -1,0 +1,64 @@
+cells: 283146 (A 148934, B 134212); largest p2 4000037
+sweep  p1_from   p1_to  cells     median_E  sd_r_obs  sd_r_pred  sd_zP_obs  sd_zP_pred_MS  sd_zP_pred_Cramer  mean_z   sd_z   min_z  max_z  n_gt3  exp_gt3  n_gt4  exp_gt4
+    A     1000   10000   1061    3832.8373    0.0108     0.0111     0.5091         0.5115             0.9697 -0.0324 0.9940 -2.9700 2.8656      0   2.8645      0   0.0672
+    A    10000  100000   8363   36547.8286    0.0039     0.0039     0.5469         0.5511             0.9764 -0.0051 0.9921 -4.1831 3.8502     28  22.5784      1   0.5297
+    A   100000 1000000  68906  359693.6068    0.0013     0.0013     0.5770         0.5765             0.9806 -0.0012 1.0010 -4.2745 4.2548    175 186.0321      3   4.3647
+    A  1000000 2000029  70436 1118047.5451    0.0007     0.0007     0.5879         0.5864             0.9822  0.0016 1.0026 -4.3587 4.0283    188 190.1628      5   4.4616
+    B  2000029 4000038 134212 2246443.0491    0.0005     0.0005     0.5926         0.5913             0.9831 -0.0009 1.0021 -4.0813 4.2711    379 362.3450      7   8.5013
+
+Held-out test on sweep B (predictions fixed before sweep B was analyzed)
+  P1 mean z -0.0009   (|mean| < 0.01)
+  P2 sd z 1.0021   (0.99 to 1.01)
+  P3 |z|>3: 379 (362.3 +/- 38.1); |z|>4: 7 (8.5 +/- 5.8)
+  P4 max|z| 4.27   (4.19 to 5.21)
+  P5 twin cells n=11989: r from -0.391% to +0.378% (within +/-0.5%); fewest primes 275346
+
+All cells with p1 >= 1000
+  n 282978, mean z -0.0006, sd z 1.0016, |z|>3 770 (764.0), |z|>4 16 (17.9)
+  smallest expected count 294.5 (p1=1019)
+  all: max|z| 4.359 at the 2.5th percentile of the null maximum; skewness +0.0013, excess kurtosis -0.0001
+  A: max|z| 4.359 at the 14.3th percentile of the null maximum; skewness +0.0006, excess kurtosis -0.0065
+  B: max|z| 4.271 at the 7.4th percentile of the null maximum; skewness +0.0022, excess kurtosis +0.0070
+
+Twin-root cells: n 26825, sd z 0.9956, max|z| 3.85; worst deficit -5.36% at p1=2657 (638 vs 674.2); max |r| above 1e6 0.599%
+
+By gap (sd of z):
+  g=2      n= 26825  sd z 0.9956
+  g=4      n= 26588  sd z 1.0044
+  g=6      n= 44851  sd z 1.0025
+  g=8-12   n= 71216  sd z 1.0044
+  g=14-30  n= 90786  sd z 0.9998
+  g=>=32   n= 22712  sd z 1.0027
+
+Lag-one correlation of z (observed vs predicted):
+  all: -0.0678 vs -0.0678 (null sd 0.0019)
+  A: -0.0727 vs -0.0730 (null sd 0.0026)
+  B: -0.0624 vs -0.0621 (null sd 0.0027)
+
+Figure 1b: 24 bins, 55 to 77648 cells per bin
+
+Sums of m consecutive cells (SD of scaled block deviation; HL predicts 1):
+  m=  1 blocks=282966  SD 1.0016 (tolerance +/-0.0327, nominal)  independent cells 1.000  Cramer 1.686  pass
+  m=  2 blocks=141446  SD 1.0026 (tolerance +/-0.0338, nominal)  independent cells 1.032  Cramer 1.765  pass
+  m=  4 blocks= 70670  SD 1.0035 (tolerance +/-0.0353, nominal)  independent cells 1.072  Cramer 1.848  pass
+  m=  8 blocks= 35280  SD 1.0026 (tolerance +/-0.0375, nominal)  independent cells 1.121  Cramer 1.939  pass
+  m= 16 blocks= 17585  SD 1.0011 (tolerance +/-0.0407, nominal)  independent cells 1.178  Cramer 2.042  pass
+  m= 32 blocks=  8736  SD 0.9991 (tolerance +/-0.0451, nominal)  independent cells 1.245  Cramer 2.159  pass
+  m= 64 blocks=  4312  SD 0.9945 (tolerance +/-0.0515, nominal)  independent cells 1.324  Cramer 2.295  pass
+  m=128 blocks=  2100  SD 1.0062 (tolerance +/-0.0609, nominal)  independent cells 1.416  Cramer 2.453  pass
+  m=256 blocks=   996  SD 1.0090 (tolerance +/-0.0748, nominal)  independent cells 1.524  Cramer 2.635  pass
+  m=512 blocks=   440  SD 0.9845 (tolerance +/-0.0974, nominal)  independent cells 1.647  Cramer 2.839  pass
+Lag-j correlations of z (observed vs Hardy-Littlewood):
+  j= 1  -0.0678 vs -0.0678  (+0.03 nominal SE)  pass
+  j= 2  -0.0271 vs -0.0275  (+0.18 nominal SE)  pass
+  j= 3  -0.0166 vs -0.0173  (+0.36 nominal SE)  pass
+  j= 4  -0.0093 vs -0.0126  (+1.77 nominal SE)  pass
+  j= 5  -0.0097 vs -0.0099  (+0.13 nominal SE)  pass
+  j= 6  -0.0090 vs -0.0082  (-0.42 nominal SE)  pass
+  j= 7  -0.0088 vs -0.0070  (-0.99 nominal SE)  pass
+  j= 8  -0.0099 vs -0.0061  (-2.05 nominal SE)  FAIL
+  j= 9  -0.0040 vs -0.0054  (+0.75 nominal SE)  pass
+  j=10  -0.0041 vs -0.0048  (+0.36 nominal SE)  pass
+  sum over j=1..10: -0.1664 vs -0.1666
+
+wrote band_statistics.csv, block_sum_statistics.csv, lag_correlations.csv, brocard_cell_deviations.png and brocard_joint_structure.png in /home/claude/results/prime-counts-brocard-cells/output
