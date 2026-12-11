@@ -1,8 +1,6 @@
-# Prime Counts Between Consecutive Prime Squares: Variance and Correlations
+# Brocard Primes: Variance and Correlations
 
-Michael M. Ross, Independent Researcher (michaelmross@cantab.net), December 2026
-
-Data, code and analysis record for the note of the same title, which is published separately on Zenodo. For consecutive primes p_k < p_{k+1}, the note compares the number of primes between p_k^2 and p_{k+1}^2 with Cramér's model and with the Hardy–Littlewood (Montgomery–Soundararajan) variance, for every cell with p_k ≥ 1000 and p_{k+1} ≤ 4,000,037.
+Data, code and analysis record for [*Brocard Primes: Variance and Correlations*](https://doi.org/10.5281/zenodo.25097094) (Ross, M. M., 2026). For consecutive primes p_k < p_{k+1}, the note compares the number of primes between p_k^2 and p_{k+1}^2 with Cramér's model and with the Hardy–Littlewood (Montgomery–Soundararajan) variance, for every cell with p_k ≥ 1000 and p_{k+1} ≤ 4,000,037.
 
 ## Contents
 
@@ -68,3 +66,7 @@ The predictions tested in the note were recorded before the statistics they pred
 These times come from the compute log. They are not an external timestamp.
 
 The sieve recounts of seven cells (three in sweep A, four in sweep B) and the check that the rows are exactly the consecutive pairs of primes up to 4,000,037 are in sections 1 and 2 of the record. The script does not repeat them.
+
+## License
+
+Code: MIT. Note and data: CC-BY 4.0.
