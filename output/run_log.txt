@@ -1,0 +1,176 @@
+cells: 664579 (A 148934, B 134212, C 129703, D 251730); repeated boundary rows dropped: 2; largest p2 10000019; left out beyond p2 = 10000019: []
+sweep  p1_min  p1_max  cells     median_E  sd_r_obs  sd_r_pred  sd_zP_obs  sd_zP_pred_MS  sd_zP_pred_Cramer  mean_z   sd_z   min_z  max_z  n_gt3   exp_gt3  n_gt4  exp_gt4
+    A    1009    9973   1061    3832.8373    0.0108     0.0111     0.5091         0.5115             0.9697 -0.0324 0.9940 -2.9700 2.8656      0    2.8645      0   0.0672
+    A   10007   99991   8363   36547.8286    0.0039     0.0039     0.5469         0.5511             0.9764 -0.0051 0.9921 -4.1831 3.8502     28   22.5784      1   0.5297
+    A  100003  999983  68906  359693.6068    0.0013     0.0013     0.5770         0.5765             0.9806 -0.0012 1.0010 -4.2745 4.2548    175  186.0321      3   4.3647
+    A 1000003 2000003  70436 1118047.5451    0.0007     0.0007     0.5879         0.5864             0.9822  0.0016 1.0026 -4.3587 4.0283    188  190.1628      5   4.4616
+    B 2000029 3999971 134212 2246443.0491    0.0005     0.0005     0.5926         0.5913             0.9831 -0.0009 1.0021 -4.0813 4.2711    379  362.3450      7   8.5013
+    C 4000037 5999993 129703 3765967.1382    0.0004     0.0004     0.5932         0.5948             0.9836 -0.0000 0.9976 -4.3981 4.4743    325  350.1716      5   8.2157
+    D 6000011 9999991 251730 5984518.0123    0.0003     0.0003     0.5979         0.5977             0.9841  0.0006 1.0003 -4.5584 4.2936    678  679.6197     16  15.9452
+  all    1009 9999991 664411 2936751.7514    0.0009     0.0009     0.5920         0.5918             0.9831 -0.0001 1.0004 -4.5584 4.4743   1773 1793.7742     37  42.0854
+
+All cells with p1 >= 1000
+  n 664411, mean z -0.0001, sd z 1.0004, |z|>3 1773 (1793.8), |z|>4 37 (42.1)
+  smallest expected count 294.5 (p1=1019)
+  largest gap ratio g/p1 0.02562 (p1=1327, g=34), so every gap is at most p1/39; smallest kappa 0.1073
+  all: max|z| 4.558 at the 3.3th percentile of the null maximum (cell 9220537, 9220559, z -4.56); skewness +0.0002, excess kurtosis -0.0061 (two standard errors 0.0060 and 0.0120)
+  A: max|z| 4.359 at the 14.3th percentile of the null maximum (cell 1261891, 1261901, z -4.36); skewness +0.0006, excess kurtosis -0.0065 (two standard errors 0.0127 and 0.0254)
+  B: max|z| 4.271 at the 7.4th percentile of the null maximum (cell 3568483, 3568489, z +4.27); skewness +0.0022, excess kurtosis +0.0070 (two standard errors 0.0134 and 0.0267)
+  C: max|z| 4.474 at the 37.0th percentile of the null maximum (cell 4364011, 4364021, z +4.47); skewness -0.0018, excess kurtosis -0.0214 (two standard errors 0.0136 and 0.0272)
+  D: max|z| 4.558 at the 27.3th percentile of the null maximum (cell 9220537, 9220559, z -4.56); skewness +0.0000, excess kurtosis -0.0051 (two standard errors 0.0098 and 0.0195)
+
+Twin-root cells: n 58945, sd z 0.9996, max|z| 3.94; worst deficit -5.36% at p1=2657 (638 vs 674.2); max |r| above 1e6 0.599%
+  sweep B: 11989 twin-root cells, fewest primes 275346, |r| at most 0.391%
+  sweep C: 11056 twin-root cells, fewest primes 525291, |r| at most 0.311%
+  sweep D: 21064 twin-root cells, fewest primes 768301, |r| at most 0.265%
+
+By gap (sd of z):
+  g=2      n= 58945  sd z 0.9996
+  g=4      n= 58581  sd z 0.9982
+  g=6      n= 99943  sd z 1.0002
+  g=8-12   n=162257  sd z 1.0012
+  g=14-30  n=220286  sd z 1.0003
+  g=>=32   n= 64399  sd z 1.0013
+
+Held-out single-cell tests (predictions from the cell boundaries alone)
+  B  mean z                                   predicted within 0.01 of 0         observed -0.0009                            pass
+  B  sd z                                     predicted 0.99 to 1.01             observed 1.0021                             pass
+  B  cells with |z|>3                         predicted 362.3 +/- 38.1           observed 379                                pass
+  B  cells with |z|>4                         predicted 8.5 +/- 5.8              observed 7                                  pass
+  B  largest |z|                              predicted 4.19 to 5.21             observed 4.27                               pass
+  B  twin-root cells: every |S/E-1| < 0.5%    predicted 11989 cells              observed -0.391% to +0.378%                 pass
+  C  mean z                                   predicted within 0.01 of 0         observed -0.0000                            pass
+  C  sd z                                     predicted 0.99 to 1.01             observed 0.9976                             pass
+  C  cells with |z|>3                         predicted 350.2 +/- 37.4           observed 325                                pass
+  C  cells with |z|>4                         predicted 8.2 +/- 5.7              observed 5                                  pass
+  C  largest |z|                              predicted 4.19 to 5.20             observed 4.47                               pass
+  C  twin-root cells: every |S/E-1| < 0.5%    predicted 11056 cells              observed -0.287% to +0.311%                 pass
+  C  twin-root cells: largest |z|             predicted 3.59 to 4.73             observed 3.76                               pass
+  C  fewest primes in a cell                  predicted 525,015 to 525,949       observed 525,291 in (4,000,301, 4,000,303)  pass
+  D  mean z                                   predicted within 0.01 of 0         observed +0.0006                            pass
+  D  sd z                                     predicted 0.99 to 1.01             observed 1.0003                             pass
+  D  cells with |z|>3                         predicted 679.6 +/- 52.1           observed 678                                pass
+  D  cells with |z|>4                         predicted 15.9 +/- 8.0             observed 16                                 pass
+  D  largest |z|                              predicted 4.33 to 5.33             observed 4.56                               pass
+  D  twin-root cells: every |S/E-1| < 0.5%    predicted 21064 cells              observed -0.265% to +0.253%                 pass
+  D  twin-root cells: largest |z|             predicted 3.75 to 4.86             observed 3.94                               pass
+  D  fewest primes in a cell                  predicted 767,345 to 768,459       observed 768,301 in (6,000,569, 6,000,571)  pass
+
+Sums of m consecutive cells, A+B (SD of scaled block deviation; HL predicts 1):
+  m=    1 blocks= 282966  SD 1.0016 (1 +/- 0.033, nominal)  independent cells 1.000  Cramer 1.686  pass
+  m=    2 blocks= 141446  SD 1.0026 (1 +/- 0.034, nominal)  independent cells 1.032  Cramer 1.765  pass
+  m=    4 blocks=  70670  SD 1.0035 (1 +/- 0.035, nominal)  independent cells 1.072  Cramer 1.848  pass
+  m=    8 blocks=  35280  SD 1.0026 (1 +/- 0.038, nominal)  independent cells 1.121  Cramer 1.939  pass
+  m=   16 blocks=  17585  SD 1.0011 (1 +/- 0.041, nominal)  independent cells 1.178  Cramer 2.042  pass
+  m=   32 blocks=   8736  SD 0.9991 (1 +/- 0.045, nominal)  independent cells 1.245  Cramer 2.159  pass
+  m=   64 blocks=   4312  SD 0.9945 (1 +/- 0.052, nominal)  independent cells 1.324  Cramer 2.295  pass
+  m=  128 blocks=   2100  SD 1.0062 (1 +/- 0.061, nominal)  independent cells 1.416  Cramer 2.453  pass
+  m=  256 blocks=    996  SD 1.0090 (1 +/- 0.075, nominal)  independent cells 1.524  Cramer 2.635  pass
+  m=  512 blocks=    440  SD 0.9845 (1 +/- 0.097, nominal)  independent cells 1.647  Cramer 2.839  pass
+Lag-j correlations of z, A+B (observed vs Hardy-Littlewood):
+  j= 1  -0.0678 vs -0.0678  (+0.03 nominal SE)
+  j= 2  -0.0271 vs -0.0275  (+0.18 nominal SE)
+  j= 3  -0.0166 vs -0.0173  (+0.36 nominal SE)
+  j= 4  -0.0093 vs -0.0126  (+1.77 nominal SE)
+  j= 5  -0.0097 vs -0.0099  (+0.13 nominal SE)
+  j= 6  -0.0090 vs -0.0082  (-0.42 nominal SE)
+  j= 7  -0.0088 vs -0.0070  (-0.99 nominal SE)
+  j= 8  -0.0099 vs -0.0061  (-2.05 nominal SE)
+  j= 9  -0.0040 vs -0.0054  (+0.75 nominal SE)
+  j=10  -0.0041 vs -0.0048  (+0.36 nominal SE)
+  sum over j=1..10: -0.1664 vs -0.1666
+
+Sums of m consecutive cells, C (SD of scaled block deviation; HL predicts 1):
+  m=    1 blocks= 129703  SD 0.9976 (1 +/- 0.034, nominal)  independent cells 1.000  Cramer 1.659  pass
+  m=    2 blocks=  64851  SD 0.9968 (1 +/- 0.036, nominal)  independent cells 1.028  Cramer 1.726  pass
+  m=    4 blocks=  32425  SD 0.9977 (1 +/- 0.038, nominal)  independent cells 1.062  Cramer 1.796  pass
+  m=    8 blocks=  16212  SD 0.9905 (1 +/- 0.041, nominal)  independent cells 1.102  Cramer 1.871  pass
+  m=   16 blocks=   8106  SD 0.9971 (1 +/- 0.046, nominal)  independent cells 1.149  Cramer 1.954  pass
+  m=   32 blocks=   4053  SD 1.0067 (1 +/- 0.052, nominal)  independent cells 1.203  Cramer 2.048  pass
+  m=   64 blocks=   2026  SD 1.0191 (1 +/- 0.061, nominal)  independent cells 1.266  Cramer 2.156  pass
+  m=  128 blocks=   1013  SD 1.0211 (1 +/- 0.074, nominal)  independent cells 1.340  Cramer 2.284  pass
+  m=  256 blocks=    506  SD 1.0035 (1 +/- 0.093, nominal)  independent cells 1.430  Cramer 2.436  pass
+  m=  512 blocks=    253  SD 1.0016 (1 +/- 0.119, nominal)  independent cells 1.540  Cramer 2.624  pass
+  m= 1024 blocks=    126  SD 1.0301 (1 +/- 0.156, nominal)  independent cells 1.681  Cramer 2.864  pass
+Lag-j correlations of z, C (observed vs Hardy-Littlewood):
+  j= 1  -0.0637 vs -0.0592  (-1.64 nominal SE)
+  j= 2  -0.0179 vs -0.0240  (+2.20 nominal SE)
+  j= 3  -0.0134 vs -0.0151  (+0.61 nominal SE)
+  j= 4  -0.0141 vs -0.0110  (-1.14 nominal SE)
+  j= 5  -0.0081 vs -0.0086  (+0.19 nominal SE)
+  j= 6  -0.0094 vs -0.0071  (-0.81 nominal SE)
+  j= 7  -0.0045 vs -0.0061  (+0.57 nominal SE)
+  j= 8  -0.0092 vs -0.0053  (-1.41 nominal SE)
+  j= 9  -0.0011 vs -0.0047  (+1.28 nominal SE)
+  j=10  -0.0062 vs -0.0042  (-0.72 nominal SE)
+  sum over j=1..10: -0.1475 vs -0.1451
+
+Sums of m consecutive cells, D (SD of scaled block deviation; HL predicts 1):
+  m=    1 blocks= 251730  SD 1.0003 (1 +/- 0.033, nominal)  independent cells 1.000  Cramer 1.651  pass
+  m=    2 blocks= 125865  SD 0.9978 (1 +/- 0.034, nominal)  independent cells 1.026  Cramer 1.716  pass
+  m=    4 blocks=  62932  SD 0.9983 (1 +/- 0.036, nominal)  independent cells 1.059  Cramer 1.782  pass
+  m=    8 blocks=  31466  SD 0.9982 (1 +/- 0.038, nominal)  independent cells 1.097  Cramer 1.853  pass
+  m=   16 blocks=  15733  SD 1.0055 (1 +/- 0.041, nominal)  independent cells 1.141  Cramer 1.931  pass
+  m=   32 blocks=   7866  SD 1.0123 (1 +/- 0.046, nominal)  independent cells 1.192  Cramer 2.019  pass
+  m=   64 blocks=   3933  SD 1.0022 (1 +/- 0.053, nominal)  independent cells 1.251  Cramer 2.119  pass
+  m=  128 blocks=   1966  SD 0.9995 (1 +/- 0.062, nominal)  independent cells 1.319  Cramer 2.236  pass
+  m=  256 blocks=    983  SD 1.0407 (1 +/- 0.075, nominal)  independent cells 1.400  Cramer 2.373  pass
+  m=  512 blocks=    491  SD 1.0383 (1 +/- 0.094, nominal)  independent cells 1.499  Cramer 2.540  pass
+  m= 1024 blocks=    245  SD 1.0459 (1 +/- 0.120, nominal)  independent cells 1.622  Cramer 2.749  pass
+  m= 2048 blocks=    122  SD 1.0782 (1 +/- 0.158, nominal)  independent cells 1.781  Cramer 3.019  pass
+  m= 4096 blocks=     54  SD 0.8911 (1 +/- 0.222, nominal)  independent cells 1.991  Cramer 3.374  pass
+Lag-j correlations of z, D (observed vs Hardy-Littlewood):
+  j= 1  -0.0580 vs -0.0568  (-0.59 nominal SE)
+  j= 2  -0.0231 vs -0.0230  (-0.07 nominal SE)
+  j= 3  -0.0135 vs -0.0145  (+0.48 nominal SE)
+  j= 4  -0.0114 vs -0.0105  (-0.45 nominal SE)
+  j= 5  -0.0041 vs -0.0083  (+2.08 nominal SE)
+  j= 6  -0.0052 vs -0.0068  (+0.83 nominal SE)
+  j= 7  -0.0088 vs -0.0058  (-1.53 nominal SE)
+  j= 8  -0.0089 vs -0.0050  (-1.94 nominal SE)
+  j= 9  -0.0041 vs -0.0045  (+0.16 nominal SE)
+  j=10  -0.0010 vs -0.0040  (+1.49 nominal SE)
+  sum over j=1..10: -0.1383 vs -0.1393
+
+Sums of m consecutive cells, all (SD of scaled block deviation; HL predicts 1):
+  m=    1 blocks= 664399  SD 1.0004 (1 +/- 0.032, nominal)  independent cells 1.000  Cramer 1.668  pass
+  m=    2 blocks= 332162  SD 1.0010 (1 +/- 0.032, nominal)  independent cells 1.029  Cramer 1.739  pass
+  m=    4 blocks= 166028  SD 1.0005 (1 +/- 0.033, nominal)  independent cells 1.065  Cramer 1.813  pass
+  m=    8 blocks=  82959  SD 1.0005 (1 +/- 0.035, nominal)  independent cells 1.108  Cramer 1.894  pass
+  m=   16 blocks=  41424  SD 0.9987 (1 +/- 0.037, nominal)  independent cells 1.158  Cramer 1.983  pass
+  m=   32 blocks=  20655  SD 0.9995 (1 +/- 0.040, nominal)  independent cells 1.217  Cramer 2.085  pass
+  m=   64 blocks=  10272  SD 1.0063 (1 +/- 0.044, nominal)  independent cells 1.285  Cramer 2.202  pass
+  m=  128 blocks=   5080  SD 1.0015 (1 +/- 0.050, nominal)  independent cells 1.364  Cramer 2.337  pass
+  m=  256 blocks=   2486  SD 1.0175 (1 +/- 0.058, nominal)  independent cells 1.457  Cramer 2.494  pass
+  m=  512 blocks=   1185  SD 1.0138 (1 +/- 0.071, nominal)  independent cells 1.564  Cramer 2.673  pass
+  m= 1024 blocks=    540  SD 1.0531 (1 +/- 0.091, nominal)  independent cells 1.690  Cramer 2.881  pass
+  m= 2048 blocks=    216  SD 1.0559 (1 +/- 0.126, nominal)  independent cells 1.831  Cramer 3.114  pass
+  m= 4096 blocks=     53  SD 0.8835 (1 +/- 0.224, nominal)  independent cells 1.990  Cramer 3.371  pass
+Lag-j correlations of z, all (observed vs Hardy-Littlewood):
+  j= 1  -0.0633 vs -0.0620  (-1.07 nominal SE)
+  j= 2  -0.0238 vs -0.0251  (+1.04 nominal SE)
+  j= 3  -0.0148 vs -0.0158  (+0.80 nominal SE)
+  j= 4  -0.0110 vs -0.0115  (+0.38 nominal SE)
+  j= 5  -0.0073 vs -0.0091  (+1.45 nominal SE)
+  j= 6  -0.0076 vs -0.0075  (-0.12 nominal SE)
+  j= 7  -0.0080 vs -0.0064  (-1.34 nominal SE)
+  j= 8  -0.0094 vs -0.0055  (-3.16 nominal SE)
+  j= 9  -0.0035 vs -0.0049  (+1.16 nominal SE)
+  j=10  -0.0034 vs -0.0044  (+0.83 nominal SE)
+  sum over j=1..10: -0.1521 vs -0.1520
+
+Joint tests by data set
+dataset  cells  m_max  blocks_at_m_max  sd_at_m_max  tol_at_m_max  sd_ind_at_m_max  sd_cramer_at_m_max  blocks_at_512  sd_at_512  sd_ind_at_512  sd_cramer_at_512  all_block_sizes_pass            lags_tested  lag_misses  lags_pass  lag_sum_observed  lag_sum_predicted  lag_sum_tol  lag8_observed  lag8_predicted  lag8_dev_se
+    A+B 282978    512              440       0.9845        0.0974           1.6471              2.8391            440     0.9845         1.6471            2.8391                  True 2-10, each within 2 SE           1      False           -0.1664            -0.1666          NaN        -0.0099         -0.0061      -2.0524
+      C 129703   1024              126       1.0301        0.1560           1.6810              2.8644            253     1.0016         1.5402            2.6244                  True 1-10, at most 2 misses           1       True           -0.1475            -0.1451       0.0176        -0.0092         -0.0053      -1.4141
+      D 251730   4096               54       0.8911        0.2225           1.9913              3.3743            491     1.0383         1.4987            2.5404                  True 1-10, at most 2 misses           1       True           -0.1383            -0.1393       0.0126        -0.0089         -0.0050      -1.9407
+
+Lag scan 1-30 pooled over A+B, C and D: largest |z| 3.16 at lag 8 (deviation -0.00388); central 95% range of the largest of 30 independent |Z|: 1.57 to 3.34
+  chance that the largest of 30 independent |Z| is at least 3.16: 0.046
+  lag 8 by data set (nominal SE): A+B -2.05, C -1.41, D -1.94
+  lag 8, sweeps C and D pooled (read after the lag-8 miss in A+B): deviation -0.00389, -2.40 nominal SE, one-sided chance 0.0082
+  chance, if the formula is exact, of at least one of 9 lags beyond 2 SE: 0.342; of three or more of 10: 0.0089
+
+Figure 1b: 27 bins, 54 to 180913 cells per bin
+
+wrote band_statistics.csv, heldout_single.csv, joint_tests.csv, block_sums.csv, lag_correlations.csv, lag_scan_pooled.csv, brocard_cell_deviations.png and brocard_joint_structure.png in /home/claude/results/prime-counts-brocard-cells/output

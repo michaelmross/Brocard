@@ -1,0 +1,23 @@
+sweep,test,predicted,observed,passed
+B,mean z,within 0.01 of 0,-0.0009,True
+B,sd z,0.99 to 1.01,1.0021,True
+B,cells with |z|>3,362.3 +/- 38.1,379,True
+B,cells with |z|>4,8.5 +/- 5.8,7,True
+B,largest |z|,4.19 to 5.21,4.27,True
+B,twin-root cells: every |S/E-1| < 0.5%,11989 cells,-0.391% to +0.378%,True
+C,mean z,within 0.01 of 0,-0.0000,True
+C,sd z,0.99 to 1.01,0.9976,True
+C,cells with |z|>3,350.2 +/- 37.4,325,True
+C,cells with |z|>4,8.2 +/- 5.7,5,True
+C,largest |z|,4.19 to 5.20,4.47,True
+C,twin-root cells: every |S/E-1| < 0.5%,11056 cells,-0.287% to +0.311%,True
+C,twin-root cells: largest |z|,3.59 to 4.73,3.76,True
+C,fewest primes in a cell,"525,015 to 525,949","525,291 in (4,000,301, 4,000,303)",True
+D,mean z,within 0.01 of 0,+0.0006,True
+D,sd z,0.99 to 1.01,1.0003,True
+D,cells with |z|>3,679.6 +/- 52.1,678,True
+D,cells with |z|>4,15.9 +/- 8.0,16,True
+D,largest |z|,4.33 to 5.33,4.56,True
+D,twin-root cells: every |S/E-1| < 0.5%,21064 cells,-0.265% to +0.253%,True
+D,twin-root cells: largest |z|,3.75 to 4.86,3.94,True
+D,fewest primes in a cell,"767,345 to 768,459","768,301 in (6,000,569, 6,000,571)",True
