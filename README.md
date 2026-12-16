@@ -4,7 +4,7 @@
 
 Data, code and analysis record for [*Brocard Primes: Variance and Correlations*](https://doi.org/10.5281/zenodo.25097094) (Ross, M. M., 2026).
 
-For consecutive primes p_k < p_{k+1}, the note compares the number of primes between p_k^2 and p_{k+1}^2 with Cramér's model and with the Hardy–Littlewood (Montgomery–Soundararajan) variance, for every cell with p_k ≥ 1000 and p_{k+1} ≤ 10,000,019. Sweep A was analyzed first. Sweeps B, C and D were held out: predictions for each were recorded from its cell boundaries before any of its deviations was computed.
+For consecutive primes p_k < p_{k+1}, the note compares the number of primes between p_k^2 and p_{k+1}^2 with Cramér's model and with the Hardy–Littlewood (Montgomery–Soundararajan) variance, for every cell with p_k ≥ 1000 and p_{k+1} ≤ 10,000,019. Sweep A was analyzed first. Sweeps B, C and D were held out, with predictions for each recorded from the cell boundaries before any deviations in it were computed.
 
 ## Contents
 
